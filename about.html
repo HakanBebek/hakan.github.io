@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakan Bebek | Hakkımda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Ana Sayfa</a></li>
+                <li><a href="about.html" class="active" data-i18n="nav_about">Hakkımda</a></li>
+                <li><a href="projects.html" data-i18n="nav_projects">Projelerim</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">İletişim</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="tr">
+                        <svg class="flag-icon" viewBox="0 0 3 2"><rect width="3" height="2" fill="#e30a17"/><circle cx="1.2" cy="1" r="0.5" fill="#fff"/><circle cx="1.32" cy="1" r="0.4" fill="#e30a17"/><polygon points="1.7,1 1.9,1.06 1.78,0.88 1.78,1.12 1.9,0.94" fill="#fff"/></svg>
+                        TR
+                    </button>
+                    <button class="lang-btn" data-lang="en">
+                        <svg class="flag-icon" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#c8102e" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6"/></svg>
+                        EN
+                    </button>
+                </div>
+                <a href="contact.html" class="pill-nav-btn" data-i18n="btn_contact">Bana Ulaş &#8599;</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cly-section">
+            <span class="cly-eyebrow" data-i18n="about_eyebrow">HAKKIMDA</span>
+            <h1 class="page-heading" data-i18n="about_title">Beni Tanıyın</h1>
+            <p class="page-sub" data-i18n="about_subtitle">Eğitimim, ilgilendiğim alanlar ve boş zamanlarımda yaptığım şeyler.</p>
+
+            <div class="about-layout">
+                <aside class="about-card">
+                    <img src="images/profil.jpg" alt="Hakan Bebek">
+                    <ul class="info-list">
+                        <li>
+                            <span data-i18n="info_name_label">Ad Soyad</span>
+                            <span>Hakan Bebek</span>
+                        </li>
+                        <li>
+                            <span data-i18n="info_city_label">Şehir</span>
+                            <span data-i18n="info_city_val">Mersin</span>
+                        </li>
+                        <li>
+                            <span data-i18n="info_dept_label">Bölüm</span>
+                            <span data-i18n="info_dept_val">Bilgisayar Müh.</span>
+                        </li>
+                        <li>
+                            <span data-i18n="info_lang_label">Diller</span>
+                            <span data-i18n="info_lang_val">Türkçe, İngilizce</span>
+                        </li>
+                    </ul>
+                </aside>
+
+                <div class="about-blocks">
+                    <div class="about-card reveal">
+                        <h3 data-i18n="bio_title">Ben Kimim?</h3>
+                        <p data-i18n="bio_desc">Bilgisayar Mühendisliği 1. sınıf öğrencisiyim. Kendimi siber güvenlik ve gömülü sistemler konularında geliştirmeye çalışıyorum.</p>
+                    </div>
+
+                    <div class="about-card reveal">
+                        <h3 data-i18n="edu_title">Eğitim ve Programlar</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <strong data-i18n="edu_1_title">Bilgisayar Mühendisliği</strong>
+                                <span data-i18n="edu_1_sub">Lisans (1. Sınıf)</span>
+                            </div>
+                            <div class="timeline-item">
+                                <strong data-i18n="edu_2_title">Siber Vatan 2027</strong>
+                                <span data-i18n="edu_2_sub">Siber güvenlik temelleri ve ağ protokolleri eğitimi</span>
+                            </div>
+                            <div class="timeline-item">
+                                <strong data-i18n="edu_3_title">Amatör İHA Pilotluğu</strong>
+                                <span data-i18n="edu_3_sub">SHGM onaylı Sportif / Amatör İHA pilot kaydı</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hakan Bebek — <span data-i18n="footer_text">Tüm hakları saklıdır.</span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakan Bebek | Projelerim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Ana Sayfa</a></li>
+                <li><a href="about.html" data-i18n="nav_about">Hakkımda</a></li>
+                <li><a href="projects.html" class="active" data-i18n="nav_projects">Projelerim</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">İletişim</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="tr">
+                        <svg class="flag-icon" viewBox="0 0 3 2"><rect width="3" height="2" fill="#e30a17"/><circle cx="1.2" cy="1" r="0.5" fill="#fff"/><circle cx="1.32" cy="1" r="0.4" fill="#e30a17"/><polygon points="1.7,1 1.9,1.06 1.78,0.88 1.78,1.12 1.9,0.94" fill="#fff"/></svg>
+                        TR
+                    </button>
+                    <button class="lang-btn" data-lang="en">
+                        <svg class="flag-icon" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#c8102e" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6"/></svg>
+                        EN
+                    </button>
+                </div>
+                <a href="contact.html" class="pill-nav-btn" data-i18n="btn_contact">Bana Ulaş &#8599;</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="projects-bg">
+        <section class="cly-section">
+            <div class="section-head">
+                <div>
+                    <span class="cly-eyebrow" data-i18n="projects_eyebrow">ÇALIŞMALARIM</span>
+                    <h1 class="page-heading" data-i18n="projects_title">Projelerim</h1>
+                </div>
+                <p data-i18n="projects_subtitle">Şimdiye kadar yaptığım projeler.</p>
+            </div>
+
+            <div class="grid-3">
+                <article class="cly-card reveal">
+                    <span class="card-index">01</span>
+                    <img src="images/proje1.jpg" alt="Kişisel Web Sitem" class="project-img">
+                    <div class="tag-row">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <h3 data-i18n="proj1_title">Kişisel Web Sitem</h3>
+                    <p data-i18n="proj1_desc">HTML, CSS ve JavaScript kullanarak hazırladığım, Türkçe ve İngilizce dil seçenekli portfolyo sitesi.</p>
+                    <a href="index.html" class="text-link" data-i18n="view_btn">İncele &#8599;</a>
+                </article>
+
+                <article class="cly-card reveal">
+                    <span class="card-index">02</span>
+                    <img src="images/proje2.jpg" alt="Banka / ATM Simülasyonu" class="project-img">
+                    <div class="tag-row">
+                        <span class="tag">Algoritma</span>
+                        <span class="tag">Simülasyon</span>
+                    </div>
+                    <h3 data-i18n="proj2_title">Banka / ATM Simülasyonu</h3>
+                    <p data-i18n="proj2_desc">Bakiye sorgulama, para yatırma/çekme işlemleri.</p>
+                    <a href="kodlar/atm.c" target="_blank" class="text-link" data-i18n="view_btn">İncele &#8599;</a>
+                </article>
+
+                <article class="cly-card reveal">
+                    <span class="card-index">03</span>
+                    <img src="images/proje3.jpg" alt="Öğrenci Bilgi Sistemi (OBS) Simülasyonu" class="project-img">
+                    <div class="tag-row">
+                        <span class="tag">Not Hesaplama</span>
+                        <span class="tag">Otomasyon</span>
+                    </div>
+                    <h3 data-i18n="proj3_title">Öğrenci Bilgi Sistemi (OBS) Simülasyonu</h3>
+                    <p data-i18n="proj3_desc">Öğrenci notlarını girme, vize/final ortalaması hesaplama, harf notu belirleme ve dersten kalıp geçme durumunu gösterme.</p>
+                    <a href="kodlar/obs.c" target="_blank" class="text-link" data-i18n="view_btn">İncele &#8599;</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hakan Bebek — <span data-i18n="footer_text">Tüm hakları saklıdır.</span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

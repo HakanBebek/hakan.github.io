@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakan Bebek | Ana Sayfa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" data-i18n="nav_home">Ana Sayfa</a></li>
+                <li><a href="about.html" data-i18n="nav_about">Hakkımda</a></li>
+                <li><a href="projects.html" data-i18n="nav_projects">Projelerim</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">İletişim</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="tr">
+                        <svg class="flag-icon" viewBox="0 0 3 2"><rect width="3" height="2" fill="#e30a17"/><circle cx="1.2" cy="1" r="0.5" fill="#fff"/><circle cx="1.32" cy="1" r="0.4" fill="#e30a17"/><polygon points="1.7,1 1.9,1.06 1.78,0.88 1.78,1.12 1.9,0.94" fill="#fff"/></svg>
+                        TR
+                    </button>
+                    <button class="lang-btn" data-lang="en">
+                        <svg class="flag-icon" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#c8102e" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6"/></svg>
+                        EN
+                    </button>
+                </div>
+                <a href="contact.html" class="pill-nav-btn" data-i18n="btn_contact">Bana Ulaş &#8599;</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="cly-hero-wrap">
+            <section class="cly-hero">
+                <div>
+                    <span class="cly-eyebrow" data-i18n="status_badge">Bilgisayar Mühendisliği - 1. Sınıf</span>
+                    <h1 data-i18n="hero_title">Merhaba, Ben <span>Hakan</span></h1>
+                    <div class="typing-line" id="typingText">&gt; Bilgisayar Mühendisliği 1. Sınıf|</div>
+                </div>
+                <div class="cly-hero-side">
+                    <p data-i18n="hero_desc">Bilgisayar Mühendisliği 1. sınıf öğrencisiyim. Yazılım, siber güvenlik ve drone teknolojileri üzerine kendimi geliştirmeye çalışıyorum.</p>
+                    <a href="projects.html" class="pill-action">
+                        <span data-i18n="btn_projects">Projelerim</span>
+                        <span class="arrow-circle">&#8599;</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+
+        <section class="cly-stats reveal">
+            <div class="stat-cell">
+                <span class="big-num" data-i18n="stat_1_num">1. Sınıf</span>
+                <span class="stat-label" data-i18n="stat_1_label">Bilgisayar Mühendisliği</span>
+            </div>
+            <div class="stat-cell">
+                <span class="big-num" data-i18n="stat_2_num">3</span>
+                <span class="stat-label" data-i18n="stat_2_label">Proje &amp; Çalışma</span>
+            </div>
+            <div class="stat-cell">
+                <span class="big-num" data-i18n="stat_3_num">TR / EN</span>
+                <span class="stat-label" data-i18n="stat_3_label">Dil Seçeneği</span>
+            </div>
+        </section>
+
+        <section class="cly-section reveal">
+            <div class="section-head">
+                <h2 data-i18n="home_focus_title">Odaklandığım Alanlar</h2>
+                <p data-i18n="home_focus_sub">Hem derslerde hem de bireysel olarak üzerine çalıştığım konular.</p>
+            </div>
+            <div class="grid-3">
+                <div class="cly-card">
+                    <span class="card-index">01</span>
+                    <h3 data-i18n="focus_1_title">Siber Güvenlik</h3>
+                    <p data-i18n="focus_1_desc">Siber Vatan 2027 kapsamında ağ protokolleri, güvenlik temelleri ve analiz.</p>
+                </div>
+                <div class="cly-card">
+                    <span class="card-index">02</span>
+                    <h3 data-i18n="focus_2_title">Web Geliştirme</h3>
+                    <p data-i18n="focus_2_desc">HTML, CSS ve JavaScript ile modern ve responsive arayüzler.</p>
+                </div>
+                <div class="cly-card">
+                    <span class="card-index">03</span>
+                    <h3 data-i18n="focus_3_title">İHA Teknolojileri</h3>
+                    <p data-i18n="focus_3_desc">Sportif / Amatör İHA pilotluğu ve temel sistem bilgisi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="green-links-strip reveal">
+            <div class="green-links-inner">
+                <div class="green-links-col">
+                    <h4>Sayfalar</h4>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="about.html">Hakkımda</a></li>
+                        <li><a href="projects.html">Projelerim</a></li>
+                        <li><a href="contact.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="green-links-col">
+                    <h4>Projeler</h4>
+                    <ul>
+                        <li><a href="index.html">Kişisel Web Sitem</a></li>
+                        <li><a href="kodlar/atm.c" target="_blank">Banka / ATM Simülasyonu</a></li>
+                        <li><a href="kodlar/obs.c" target="_blank">OBS Simülasyonu</a></li>
+                    </ul>
+                </div>
+                <div class="green-links-col">
+                    <h4>Bağlantılar</h4>
+                    <ul>
+                        <li><a href="https://github.com/HakanBebek" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/hakanbebek33" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/hakannbbk/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="mailto:hakanbebek.96.gs@gmail.com">hakanbebek.96.gs@gmail.com</a></li>
+                    </ul>
+                    <div class="social-circles">
+                        <a href="https://github.com/HakanBebek" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/hakanbebek33" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/hakannbbk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="split-panel reveal">
+            <div class="split-panel-left">
+                <h2>İletişime Geçin</h2>
+                <p>Sorularınız, projeler veya iş birliği için mesaj bırakabilirsiniz.</p>
+                <a href="contact.html" class="pill-action">
+                    <span data-i18n="btn_contact">Bana Ulaş</span>
+                    <span class="arrow-circle">&#8599;</span>
+                </a>
+            </div>
+            <div class="split-panel-right"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hakan Bebek — <span data-i18n="footer_text">Tüm hakları saklıdır.</span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

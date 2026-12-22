@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakan Bebek | İletişim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Ana Sayfa</a></li>
+                <li><a href="about.html" data-i18n="nav_about">Hakkımda</a></li>
+                <li><a href="projects.html" data-i18n="nav_projects">Projelerim</a></li>
+                <li><a href="contact.html" class="active" data-i18n="nav_contact">İletişim</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="tr">
+                        <svg class="flag-icon" viewBox="0 0 3 2"><rect width="3" height="2" fill="#e30a17"/><circle cx="1.2" cy="1" r="0.5" fill="#fff"/><circle cx="1.32" cy="1" r="0.4" fill="#e30a17"/><polygon points="1.7,1 1.9,1.06 1.78,0.88 1.78,1.12 1.9,0.94" fill="#fff"/></svg>
+                        TR
+                    </button>
+                    <button class="lang-btn" data-lang="en">
+                        <svg class="flag-icon" viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#c8102e" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6"/></svg>
+                        EN
+                    </button>
+                </div>
+                <a href="contact.html" class="pill-nav-btn" data-i18n="btn_contact">İletişim &#8599;</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cly-section">
+            <span class="cly-eyebrow" data-i18n="contact_eyebrow">İLETİŞİM</span>
+            <h1 class="page-heading" data-i18n="contact_title">Bana Ulaşın</h1>
+            <p class="page-sub" data-i18n="contact_subtitle">Soru sormak veya iletişime geçmek için formu doldurabilirsiniz.</p>
+
+            <div class="contact-layout">
+                <div class="about-card reveal">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <strong data-i18n="contact_email_label">E-posta</strong>
+                            <span>hakanbebek.96.gs@gmail.com</span>
+                        </div>
+                        <div class="timeline-item">
+                            <strong data-i18n="contact_phone_label">Telefon</strong>
+                            <span>+90 552 644 07 31</span>
+                        </div>
+                        <div class="timeline-item">
+                            <strong data-i18n="contact_loc_label">Konum</strong>
+                            <span data-i18n="contact_loc_val">Batman, Türkiye</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-card reveal">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" data-i18n="form_name_label">Adınız</label>
+                            <input type="text" id="name" name="name" placeholder=" Örn: Hakan Bebek">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="form_email_label">E-posta Adresiniz</label>
+                            <input type="email" id="email" name="email" placeholder="ornek@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="form_msg_label">Mesajınız</label>
+                            <textarea id="message" name="message" rows="5" placeholder="..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-pill" data-i18n="form_submit_btn">Gönder &#8599;</button>
+                        <p id="formFeedback" class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hakan Bebek — <span data-i18n="footer_text">Tüm hakları saklıdır.</span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
